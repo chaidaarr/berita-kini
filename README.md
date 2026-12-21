@@ -22,6 +22,6 @@ npm run build    # hasil build di folder dist
    ```
 3. Di GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. Buka tab **Actions**, tunggu workflow "Deploy to GitHub Pages" selesai (hijau).
-5. Website aktif di `https://USERNAME.github.io/berita-kini/`.
+5. Website aktif di `https://chaidaarr.github.io/berita-kini/`.
 
 Setiap `git push` ke branch `main` akan men-deploy ulang otomatis.
